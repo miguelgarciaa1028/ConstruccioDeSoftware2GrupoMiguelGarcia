@@ -1,0 +1,59 @@
+[
+  {
+    "description": "Cliente natural adulto con cuenta activa",
+    "request": {
+      "username": "juandavidperez101",
+      "password": "Test1111!",
+      "documentNumber": "1000000001",
+      "fullName": "Juan David Pérez",
+      "email": "juandavidperez101@banco.com",
+      "phoneNumber": "3101112233",
+      "role": "NATURAL_PERSON_CLIENT",
+      "address": "Calle 12 # 34-56, Bogotá",
+      "birthDate": "1980-01-15"
+    }
+  },
+  {
+    "description": "Cliente natural adulto sin cuenta",
+    "request": {
+      "username": "mariacamilarestrepo202",
+      "password": "Test2222!",
+      "documentNumber": "1000000002",
+      "fullName": "María Camila Restrepo",
+      "email": "mariacamilarestrepo202@banco.com",
+      "phoneNumber": "3204445566",
+      "role": "NATURAL_PERSON_CLIENT",
+      "address": "Carrera 7 # 8-90, Medellín",
+      "birthDate": "2003-03-20"
+    }
+  },
+  {
+    "description": "Cliente natural joven (>18 años)",
+    "request": {
+      "username": "pedroantoniogomez303",
+      "password": "Test3333!",
+      "documentNumber": "1000000003",
+      "fullName": "Pedro Antonio Gómez",
+      "email": "pedroantoniogomez303@banco.com",
+      "phoneNumber": "3007778899",
+      "role": "NATURAL_PERSON_CLIENT",
+      "address": "Avenida Siempre Viva 123, Cali",
+      "birthDate": "1955-07-01"
+    }
+  },
+  {
+    "description": "Cliente natural con relatedClientDocumentNumber de empresa",
+    "request": {
+      "username": "anasofialopez404",
+      "password": "Test4444!",
+      "documentNumber": "1000000004",
+      "fullName": "Ana Sofía López",
+      "email": "anasofialopez404@empresa.com",
+      "phoneNumber": "3150001122",
+      "role": "NATURAL_PERSON_CLIENT",
+      "relatedClientDocumentNumber": "900123456",
+      "address": "Transversal 45 # 78-90 Edificio El Dorado Apartamento 501, Barrio La Castellana, Barranquilla",
+      "birthDate": "1975-11-30"
+    }
+  }
+]

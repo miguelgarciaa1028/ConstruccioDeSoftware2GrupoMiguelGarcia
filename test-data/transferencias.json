@@ -1,0 +1,20 @@
+[
+  {
+    "sourceAccountNumber": "7000000001",
+    "destinationAccountNumber": "7000000002",
+    "amount": 750000,
+    "description": "Transferencia de prueba entre cuentas de ahorro"
+  },
+  {
+    "sourceAccountNumber": "7000000003",
+    "destinationAccountNumber": "7000000004",
+    "amount": 1500000,
+    "description": "Transferencia que supera el umbral de aprobación"
+  },
+  {
+    "sourceAccountNumber": "7000000002",
+    "destinationAccountNumber": "7000000001",
+    "amount": 250000,
+    "description": "Transferencia interna menor al umbral"
+  }
+]

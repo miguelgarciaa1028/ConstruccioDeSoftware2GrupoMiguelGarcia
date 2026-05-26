@@ -1,0 +1,52 @@
+[
+  {
+    "description": "Cuenta SAVINGS en COP con saldo inicial 1000000",
+    "request": {
+      "ownerIdentification": "1000000001",
+      "accountType": "SAVINGS",
+      "currency": "COP",
+      "initialBalance": 1000000.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Cuenta CHECKING en COP con saldo inicial 5000000",
+    "request": {
+      "ownerIdentification": "1000000001",
+      "accountType": "CHECKING",
+      "currency": "COP",
+      "initialBalance": 5000000.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Cuenta SAVINGS en USD con saldo inicial 500",
+    "request": {
+      "ownerIdentification": "1000000002",
+      "accountType": "SAVINGS",
+      "currency": "USD",
+      "initialBalance": 500.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Cuenta con saldo inicial 0",
+    "request": {
+      "ownerIdentification": "1000000003",
+      "accountType": "SAVINGS",
+      "currency": "COP",
+      "initialBalance": 0.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Caso negativo: accountType inválido",
+    "request": {
+      "ownerIdentification": "1000000004",
+      "accountType": "INVALID",
+      "currency": "COP",
+      "initialBalance": 100000.0
+    },
+    "expectedStatus": 400
+  }
+]

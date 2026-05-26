@@ -1,0 +1,34 @@
+[
+  {
+    "description": "Aprobar préstamo",
+    "request": {
+      "loanId": 1001,
+      "approvedAmount": 4500000.0,
+      "interestRate": 1.5
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Rechazar préstamo",
+    "request": {
+      "loanId": 1002
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Desembolsar préstamo",
+    "request": {
+      "loanId": 1003
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Caso negativo: aprobar con loanId 0",
+    "request": {
+      "loanId": 0,
+      "approvedAmount": 1000000.0,
+      "interestRate": 1.0
+    },
+    "expectedStatus": 400
+  }
+]

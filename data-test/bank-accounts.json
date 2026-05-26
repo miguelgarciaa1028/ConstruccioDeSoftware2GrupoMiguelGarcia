@@ -1,0 +1,7 @@
+[
+  { "description": "Savings account active COP", "request": { "ownerIdentification": "1111111111", "accountType": "SAVINGS", "currency": "COP", "initialBalance": 100000.00 }, "expectedStatus": 201 },
+  { "description": "Current account active COP", "request": { "ownerIdentification": "1111111111", "accountType": "CURRENT", "currency": "COP", "initialBalance": 50000.00 }, "expectedStatus": 201 },
+  { "description": "Company account", "request": { "ownerIdentification": "3333333333", "accountType": "CURRENT", "currency": "COP", "initialBalance": 1000000.00 }, "expectedStatus": 201 },
+  { "description": "Zero balance account", "request": { "ownerIdentification": "1111111111", "accountType": "SAVINGS", "currency": "COP", "initialBalance": 0.00 }, "expectedStatus": 201 },
+  { "description": "Blocked account", "request": { "ownerIdentification": "1111111111", "accountType": "SAVINGS", "currency": "COP", "initialBalance": 1000.00, "forceStatus": "BLOCKED" }, "expectedStatus": 201 }
+]

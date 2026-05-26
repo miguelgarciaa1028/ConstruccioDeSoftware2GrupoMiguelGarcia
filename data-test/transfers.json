@@ -1,0 +1,8 @@
+[
+  { "description": "Natural under threshold - executed", "request": { "sourceAccountNumber": "ACC-EXAMPLE-001", "destinationAccountNumber": "ACC-EXAMPLE-002", "amount": 1000.00, "description": "Pago pequeño" }, "expectedStatus": 201, "expectedTransferStatus": "EXECUTED" },
+  { "description": "Company over threshold - pending", "request": { "sourceAccountNumber": "ACC-COMP-001", "destinationAccountNumber": "ACC-EXAMPLE-002", "amount": 2000000.00, "description": "Pago grande empresa" }, "expectedStatus": 201, "expectedTransferStatus": "PENDING" },
+  { "description": "Company under threshold - executed", "request": { "sourceAccountNumber": "ACC-COMP-001", "destinationAccountNumber": "ACC-EXAMPLE-002", "amount": 50000.00, "description": "Pago empresa pequeño" }, "expectedStatus": 201, "expectedTransferStatus": "EXECUTED" },
+  { "description": "Insufficient funds", "request": { "sourceAccountNumber": "ACC-EXAMPLE-LOW", "destinationAccountNumber": "ACC-EXAMPLE-002", "amount": 999999999.00, "description": "Pago imposible" }, "expectedStatus": 400 },
+  { "description": "Destination blocked", "request": { "sourceAccountNumber": "ACC-EXAMPLE-001", "destinationAccountNumber": "ACC-BLOCKED-001", "amount": 10000.00, "description": "Pago a bloqueada" }, "expectedStatus": 400 }
+]
+

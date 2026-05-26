@@ -1,0 +1,72 @@
+[
+  {
+    "description": "Empleado bank teller employee 1",
+    "request": {
+      "username": "juanperez123",
+      "password": "Test1234!",
+      "documentNumber": "1012345678",
+      "fullName": "Juan Pérez",
+      "email": "juanperez123@banco.com",
+      "phoneNumber": "3101234567",
+      "role": "BANK_TELLER_EMPLOYEE",
+      "address": "Calle 10 # 20-30, Bogotá",
+      "birthDate": "1985-05-15"
+    }
+  },
+  {
+    "description": "Empleado commercial employee 1",
+    "request": {
+      "username": "mariagonzalez456",
+      "password": "Test5678!",
+      "documentNumber": "1023456789",
+      "fullName": "María González",
+      "email": "mariagonzalez456@banco.com",
+      "phoneNumber": "3202345678",
+      "role": "COMMERCIAL_EMPLOYEE",
+      "address": "Carrera 5 # 15-25, Medellín",
+      "birthDate": "1990-08-22"
+    }
+  },
+  {
+    "description": "Empleado internal analyst 1",
+    "request": {
+      "username": "carlosrodriguez789",
+      "password": "Test9012!",
+      "documentNumber": "1034567890",
+      "fullName": "Carlos Rodríguez",
+      "email": "carlosrodriguez789@banco.com",
+      "phoneNumber": "3003456789",
+      "role": "INTERNAL_ANALYST",
+      "address": "Avenida 30 # 40-50, Cali",
+      "birthDate": "1988-11-01"
+    }
+  },
+  {
+    "description": "Empleado company supervisor 1",
+    "request": {
+      "username": "anasuarez012",
+      "password": "Test3456!",
+      "documentNumber": "1045678901",
+      "fullName": "Ana Suárez",
+      "email": "anasuarez012@banco.com",
+      "phoneNumber": "3154567890",
+      "role": "COMPANY_SUPERVISOR",
+      "address": "Diagonal 68 Sur # 20-30 Este, Barranquilla",
+      "birthDate": "1980-03-10"
+    }
+  },
+  {
+    "description": "Empleado internal analyst 2",
+    "request": {
+      "username": "pedrogomez345",
+      "password": "Test7890!",
+      "documentNumber": "1056789012",
+      "fullName": "Pedro Gómez",
+      "email": "pedrogomez345@banco.com",
+      "phoneNumber": "3055678901",
+      "role": "INTERNAL_ANALYST",
+      "address": "Calle 50 # 60-70, Cartagena",
+      "birthDate": "1992-07-25"
+    }
+  }
+]

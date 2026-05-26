@@ -1,0 +1,26 @@
+[
+  {
+    "documentNumber": "1000000001",
+    "fullname": "Juan David Pérez",
+    "email": "juandavid.perez@banco.com",
+    "phoneNumber": "3101112233",
+    "address": "Calle 12 # 34-56, Bogotá",
+    "birthDate": "1980-01-15"
+  },
+  {
+    "documentNumber": "1000000002",
+    "fullname": "María Camila Restrepo",
+    "email": "maria.restrepo@banco.com",
+    "phoneNumber": "3204445566",
+    "address": "Carrera 7 # 8-90, Medellín",
+    "birthDate": "2003-03-20"
+  },
+  {
+    "documentNumber": "1000000003",
+    "fullname": "Pedro Antonio Gómez",
+    "email": "pedro.gomez@banco.com",
+    "phoneNumber": "3007778899",
+    "address": "Avenida Siempre Viva 123, Cali",
+    "birthDate": "1955-07-01"
+  }
+]

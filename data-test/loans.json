@@ -1,0 +1,8 @@
+[
+  { "description": "Standard loan request", "request": { "loanType": "PERSONAL", "clientIdentification": "1111111111", "requestedAmount": 100000.00, "termMonths": 12, "disbursementAccountNumber": "ACC-DEST-001" }, "expectedStatus": 201 },
+  { "description": "High amount loan request", "request": { "loanType": "PERSONAL", "clientIdentification": "1111111111", "requestedAmount": 50000000.00, "termMonths": 120, "disbursementAccountNumber": "ACC-DEST-001" }, "expectedStatus": 201 },
+  { "description": "Short term loan request", "request": { "loanType": "PERSONAL", "clientIdentification": "1111111111", "requestedAmount": 50000.00, "termMonths": 1, "disbursementAccountNumber": "ACC-DEST-001" }, "expectedStatus": 201 },
+  { "description": "Destination account missing (negative case)", "request": { "loanType": "PERSONAL", "clientIdentification": "1111111111", "requestedAmount": 100000.00, "termMonths": 12, "disbursementAccountNumber": "NON_EXISTENT" }, "expectedStatus": 400 },
+  { "description": "Negative amount validation", "request": { "loanType": "PERSONAL", "clientIdentification": "1111111111", "requestedAmount": -1000.00, "termMonths": 12, "disbursementAccountNumber": "ACC-DEST-001" }, "expectedStatus": 400 }
+]
+

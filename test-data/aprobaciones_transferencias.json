@@ -1,0 +1,30 @@
+[
+  {
+    "description": "Aprobar transferencia PENDING",
+    "request": {
+      "transferId": 2002
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Rechazar transferencia PENDING",
+    "request": {
+      "transferId": 2001
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Caso negativo: aprobar transferId 0",
+    "request": {
+      "transferId": 0
+    },
+    "expectedStatus": 400
+  },
+  {
+    "description": "Caso negativo: rechazar transferId inexistente",
+    "request": {
+      "transferId": 99999
+    },
+    "expectedStatus": 400
+  }
+]

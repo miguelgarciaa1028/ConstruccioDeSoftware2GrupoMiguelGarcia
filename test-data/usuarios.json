@@ -1,0 +1,81 @@
+[
+  {
+    "username": "analista01",
+    "password": "Analista#2026",
+    "role": "INTERNAL_ANALYST",
+    "documentNumber": "1023456789",
+    "fullName": "Carlos Andrés Mendoza",
+    "email": "c.mendoza@bancoseguro.com",
+    "phoneNumber": "3012345678",
+    "address": "Carrera 15 # 93-47, Bogotá",
+    "birthDate": "1988-03-15"
+  },
+  {
+    "username": "cajero01",
+    "password": "Cajero#2026",
+    "role": "BANK_TELLER_EMPLOYEE",
+    "documentNumber": "1034567890",
+    "fullName": "Laura Marcela Ríos",
+    "email": "l.rios@bancoseguro.com",
+    "phoneNumber": "3002345678",
+    "address": "Calle 48 # 21-10, Medellín",
+    "birthDate": "1986-06-21"
+  },
+  {
+    "username": "supervisor01",
+    "password": "Supervisor#2026",
+    "role": "COMPANY_SUPERVISOR",
+    "documentNumber": "1045678901",
+    "fullName": "Sofía Fernanda Gómez",
+    "email": "s.gomez@bancoseguro.com",
+    "phoneNumber": "3203456789",
+    "address": "Avenida 6 Norte # 14-30, Cali",
+    "birthDate": "1982-09-10"
+  },
+  {
+    "username": "cliente01",
+    "password": "Cliente#2026",
+    "role": "NATURAL_PERSON_CLIENT",
+    "documentNumber": "1000000001",
+    "fullName": "Juan David Pérez",
+    "email": "juandavid.perez@banco.com",
+    "phoneNumber": "3101112233",
+    "address": "Calle 12 # 34-56, Bogotá",
+    "birthDate": "1980-01-15",
+    "relatedClientDocumentNumber": "1000000001"
+  },
+  {
+    "username": "empresa01",
+    "password": "Empresa#2026",
+    "role": "COMPANY_CLIENT",
+    "documentNumber": "900123456",
+    "fullName": "Constructora Andina S.A.S.",
+    "email": "contacto@andina.com",
+    "phoneNumber": "3152223344",
+    "address": "Carrera 7 # 72-64, Bogotá",
+    "birthDate": "2000-01-01",
+    "relatedClientDocumentNumber": "1034567890"
+  },
+  {
+    "username": "comercial01",
+    "password": "Comercial#2026",
+    "role": "COMMERCIAL_EMPLOYEE",
+    "documentNumber": "1056789012",
+    "fullName": "Daniel Felipe Torres",
+    "email": "d.torres@bancoseguro.com",
+    "phoneNumber": "3004567890",
+    "address": "Carrera 11 # 45-18, Barranquilla",
+    "birthDate": "1990-11-25"
+  },
+  {
+    "username": "business01",
+    "password": "Business#2026",
+    "role": "BUSINESS_EMPLOYEE",
+    "documentNumber": "1067890123",
+    "fullName": "Mariana Torres",
+    "email": "m.torres@bancoseguro.com",
+    "phoneNumber": "3056789012",
+    "address": "Diagonal 30 # 12-80, Cartagena",
+    "birthDate": "1987-04-08"
+  }
+]

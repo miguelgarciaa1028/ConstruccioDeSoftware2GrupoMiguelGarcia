@@ -1,0 +1,18 @@
+[
+  {
+    "documentNumber": "900123456",
+    "fullname": "Constructora Andina S.A.S.",
+    "email": "contacto@andina.com",
+    "phoneNumber": "3152223344",
+    "address": "Carrera 7 # 72-64, Bogotá",
+    "legalRepresentativeDocument": "1034567890"
+  },
+  {
+    "documentNumber": "900987654",
+    "fullname": "Tecnologías del Pacífico S.A.S.",
+    "email": "admin@pacifico-tech.com",
+    "phoneNumber": "3125556677",
+    "address": "Calle 58 # 13-22, Cali",
+    "legalRepresentativeDocument": "1045678901"
+  }
+]

@@ -1,0 +1,8 @@
+[
+  { "description": "Login successful INTERNAL_ANALYST", "request": { "username": "analista", "password": "Analista123!" }, "expectedStatus": 200 },
+  { "description": "Login successful TELLER", "request": { "username": "cajero", "password": "Cajero123!" }, "expectedStatus": 200 },
+  { "description": "Login successful COMPANY_SUPERVISOR", "request": { "username": "supervisor", "password": "Supervisor123!" }, "expectedStatus": 200 },
+  { "description": "Invalid password", "request": { "username": "analista", "password": "WrongPass" }, "expectedStatus": 401 },
+  { "description": "Non existing user", "request": { "username": "noexist", "password": "Noexist123" }, "expectedStatus": 401 }
+]
+

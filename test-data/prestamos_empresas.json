@@ -1,0 +1,46 @@
+[
+  {
+    "description": "Préstamo BUSINESS monto 50000000, plazo 36 meses",
+    "request": {
+      "loanType": "BUSINESS",
+      "clientIdentification": "900123456",
+      "requestedAmount": 50000000.0,
+      "termMonths": 36,
+      "disbursementAccountNumber": "ACC-AABBCCDD11223344"
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Préstamo BUSINESS monto 200000000, plazo 120 meses",
+    "request": {
+      "loanType": "BUSINESS",
+      "clientIdentification": "800987654",
+      "requestedAmount": 200000000.0,
+      "termMonths": 120,
+      "disbursementAccountNumber": "ACC-EEFFGGHH55667788"
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Caso negativo: loanType inválido",
+    "request": {
+      "loanType": "INVALID_TYPE",
+      "clientIdentification": "900123456",
+      "requestedAmount": 10000000.0,
+      "termMonths": 12,
+      "disbursementAccountNumber": "ACC-AABBCCDD11223344"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "description": "Caso negativo: disbursementAccountNumber inexistente",
+    "request": {
+      "loanType": "BUSINESS",
+      "clientIdentification": "800987654",
+      "requestedAmount": 5000000.0,
+      "termMonths": 12,
+      "disbursementAccountNumber": "ACC-NONEXISTENT99999"
+    },
+    "expectedStatus": 400
+  }
+]

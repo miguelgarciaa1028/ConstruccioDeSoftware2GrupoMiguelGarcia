@@ -1,0 +1,42 @@
+[
+  {
+    "description": "Cuenta CHECKING en COP con saldo 20000000 (para transferencias sobre umbral)",
+    "request": {
+      "ownerIdentification": "900123456",
+      "accountType": "CHECKING",
+      "currency": "COP",
+      "initialBalance": 20000000.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Cuenta SAVINGS en COP con saldo 5000000",
+    "request": {
+      "ownerIdentification": "900123456",
+      "accountType": "SAVINGS",
+      "currency": "COP",
+      "initialBalance": 5000000.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Cuenta CHECKING en USD con saldo 10000",
+    "request": {
+      "ownerIdentification": "800987654",
+      "accountType": "CHECKING",
+      "currency": "USD",
+      "initialBalance": 10000.0
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Caso negativo: ownerIdentification inexistente",
+    "request": {
+      "ownerIdentification": "999999999",
+      "accountType": "SAVINGS",
+      "currency": "COP",
+      "initialBalance": 100000.0
+    },
+    "expectedStatus": 404
+  }
+]

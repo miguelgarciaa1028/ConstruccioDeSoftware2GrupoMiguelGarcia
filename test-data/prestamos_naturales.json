@@ -1,0 +1,57 @@
+[
+  {
+    "description": "Préstamo PERSONAL monto 5000000, plazo 24 meses",
+    "request": {
+      "loanType": "PERSONAL",
+      "clientIdentification": "1000000001",
+      "requestedAmount": 5000000.0,
+      "termMonths": 24,
+      "disbursementAccountNumber": "ACC-1234567890ABCDEF"
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Préstamo VEHICLE monto 30000000, plazo 60 meses",
+    "request": {
+      "loanType": "VEHICLE",
+      "clientIdentification": "1000000002",
+      "requestedAmount": 30000000.0,
+      "termMonths": 60,
+      "disbursementAccountNumber": "ACC-FEDCBA0987654321"
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Préstamo MORTGAGE monto 150000000, plazo 240 meses",
+    "request": {
+      "loanType": "MORTGAGE",
+      "clientIdentification": "1000000003",
+      "requestedAmount": 150000000.0,
+      "termMonths": 240,
+      "disbursementAccountNumber": "ACC-9876543210FEDCBA"
+    },
+    "expectedStatus": 201
+  },
+  {
+    "description": "Caso negativo: monto 0",
+    "request": {
+      "loanType": "PERSONAL",
+      "clientIdentification": "1000000004",
+      "requestedAmount": 0.0,
+      "termMonths": 12,
+      "disbursementAccountNumber": "ACC-1234567890ABCDEF"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "description": "Caso negativo: plazo 0",
+    "request": {
+      "loanType": "PERSONAL",
+      "clientIdentification": "1000000004",
+      "requestedAmount": 1000000.0,
+      "termMonths": 0,
+      "disbursementAccountNumber": "ACC-1234567890ABCDEF"
+    },
+    "expectedStatus": 400
+  }
+]

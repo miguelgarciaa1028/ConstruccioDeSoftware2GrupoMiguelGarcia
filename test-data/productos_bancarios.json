@@ -1,0 +1,20 @@
+[
+  {
+    "productCode": "SAV-COP-STD",
+    "productName": "Cuenta Ahorros Estándar",
+    "category": "ACCOUNT",
+    "requiresApproval": false
+  },
+  {
+    "productCode": "CHK-USD-PRM",
+    "productName": "Cuenta Corriente Premium",
+    "category": "ACCOUNT",
+    "requiresApproval": false
+  },
+  {
+    "productCode": "LOAN-PER-01",
+    "productName": "Préstamo Personal Base",
+    "category": "LOAN",
+    "requiresApproval": true
+  }
+]

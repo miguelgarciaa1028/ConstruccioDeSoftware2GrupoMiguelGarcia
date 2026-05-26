@@ -1,0 +1,50 @@
+[
+  {
+    "description": "Login exitoso INTERNAL_ANALYST",
+    "request": {
+      "username": "carlosrodriguez789",
+      "password": "Test9012!"
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Login exitoso BANK_TELLER_EMPLOYEE",
+    "request": {
+      "username": "juanperez123",
+      "password": "Test1234!"
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Login exitoso COMPANY_SUPERVISOR",
+    "request": {
+      "username": "anasuarez012",
+      "password": "Test3456!"
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Login exitoso NATURAL_PERSON_CLIENT",
+    "request": {
+      "username": "juandavidperez101",
+      "password": "Test1111!"
+    },
+    "expectedStatus": 200
+  },
+  {
+    "description": "Caso negativo: contraseña incorrecta",
+    "request": {
+      "username": "carlosrodriguez789",
+      "password": "WrongPassword!"
+    },
+    "expectedStatus": 400
+  },
+  {
+    "description": "Caso negativo: usuario inexistente",
+    "request": {
+      "username": "nonexistentuser123",
+      "password": "Test1234!"
+    },
+    "expectedStatus": 400
+  }
+]

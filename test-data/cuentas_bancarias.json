@@ -1,0 +1,30 @@
+[
+  {
+    "ownerIdentification": "1000000001",
+    "accountType": "SAVINGS",
+    "currency": "COP",
+    "initialBalance": 250000,
+    "productCode": "SAV-COP-001"
+  },
+  {
+    "ownerIdentification": "1000000002",
+    "accountType": "SAVINGS",
+    "currency": "USD",
+    "initialBalance": 1500,
+    "productCode": "SAV-USD-001"
+  },
+  {
+    "ownerIdentification": "900123456",
+    "accountType": "CHECKING",
+    "currency": "COP",
+    "initialBalance": 1000000,
+    "productCode": "CHK-COP-001"
+  },
+  {
+    "ownerIdentification": "900987654",
+    "accountType": "CHECKING",
+    "currency": "USD",
+    "initialBalance": 5000,
+    "productCode": "CHK-USD-001"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "loanType": "PERSONAL",
+    "clientIdentification": "1000000001",
+    "requestedAmount": 12000000,
+    "termMonths": 36,
+    "destinationAccountNumber": "7000000001",
+    "disbursementAccountNumber": "7000000001"
+  },
+  {
+    "loanType": "BUSINESS",
+    "clientIdentification": "900123456",
+    "requestedAmount": 75000000,
+    "termMonths": 48,
+    "destinationAccountNumber": "7000000003",
+    "disbursementAccountNumber": "7000000003"
+  },
+  {
+    "loanType": "MORTGAGE",
+    "clientIdentification": "1000000002",
+    "requestedAmount": 180000000,
+    "termMonths": 240,
+    "destinationAccountNumber": "7000000002",
+    "disbursementAccountNumber": "7000000002"
+  },
+  {
+    "loanType": "VEHICLE",
+    "clientIdentification": "1000000003",
+    "requestedAmount": 45000000,
+    "termMonths": 60,
+    "destinationAccountNumber": "7000000004",
+    "disbursementAccountNumber": "7000000004"
+  }
+]

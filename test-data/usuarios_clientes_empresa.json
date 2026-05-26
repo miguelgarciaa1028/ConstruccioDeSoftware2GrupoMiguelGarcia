@@ -1,0 +1,45 @@
+[
+  {
+    "description": "Representante de empresa mediana",
+    "request": {
+      "username": "representanteempresa101",
+      "password": "Test5555!",
+      "documentNumber": "900123456",
+      "fullName": "Gerente General",
+      "email": "gerente@tecnosoluciones.com",
+      "phoneNumber": "3001234567",
+      "role": "COMPANY_CLIENT",
+      "address": "Calle 100 # 15-20, Bogotá",
+      "birthDate": "1970-02-28"
+    }
+  },
+  {
+    "description": "Representante de empresa grande",
+    "request": {
+      "username": "representanteempresa202",
+      "password": "Test6666!",
+      "documentNumber": "800987654",
+      "fullName": "Director Financiero",
+      "email": "financiero@inversionesfuturo.com",
+      "phoneNumber": "3109876543",
+      "role": "COMPANY_CLIENT",
+      "address": "Carrera 43A # 7-50, Medellín",
+      "birthDate": "1965-09-10"
+    }
+  },
+  {
+    "description": "Empleado de empresa (BUSINESS_EMPLOYEE)",
+    "request": {
+      "username": "empleadoempresa303",
+      "password": "Test7777!",
+      "documentNumber": "1000000006",
+      "fullName": "Jefe de Proyectos",
+      "email": "proyectos@tecnosoluciones.com",
+      "phoneNumber": "3015556677",
+      "role": "BUSINESS_EMPLOYEE",
+      "relatedClientDocumentNumber": "900123456",
+      "address": "Calle 100 # 15-20, Bogotá",
+      "birthDate": "1988-04-12"
+    }
+  }
+]
